@@ -1,0 +1,12 @@
+<resources>
+    <color name="obsidian">#0B0C10</color>
+    <style name="Theme.MultiClone.Base" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/start_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/obsidian</item>
+        <item name="colorAccent">#00F0FF</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+    <style name="Theme.MultiClone" parent="Theme.MultiClone.Base"/>
+</resources>

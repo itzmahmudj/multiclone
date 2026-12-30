@@ -1,0 +1,18 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="dev.echo.sample" android:versionCode="1" android:versionName="1.0">
+    <uses-sdk android:minSdkVersion="26" android:targetSdkVersion="35"/>
+    <permission android:name="dev.echo.sample.LOCAL" android:protectionLevel="signature"/>
+    <uses-permission android:name="dev.echo.sample.LOCAL"/>
+    <queries><package android:name="com.multiclone.app"/></queries>
+    <application android:label="@string/app_name" android:icon="@mipmap/original" android:theme="@android:style/Theme.Material.NoActionBar">
+        <activity android:name=".Hello" android:exported="true" android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <provider android:name=".Storage" android:authorities="dev.echo.sample.files;other.demo.files" android:exported="false"/>
+        <provider android:name="dev.multiclone.cache.CacheProvider" android:authorities="dev.echo.sample.mc_cache"
+            android:permission="com.multiclone.app.permission.CACHE" android:exported="true"/>
+    </application>
+</manifest>

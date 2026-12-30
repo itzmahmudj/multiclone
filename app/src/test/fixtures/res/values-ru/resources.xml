@@ -1,0 +1,1 @@
+<resources><string name="app_name">Echo Sample</string><string name="hello">Проверка кэша</string><string name="seed">Записать метку в кэш</string><string name="empty">Кэш пуст</string><string name="error">Ошибка хранилища</string></resources>

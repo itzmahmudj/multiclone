@@ -1,0 +1,1 @@
+<resources><string name="app_name">Echo Sample</string><string name="hello">Cache test</string><string name="seed">Write a new cache marker</string><string name="empty">Empty cache</string><string name="error">Storage error</string></resources>
