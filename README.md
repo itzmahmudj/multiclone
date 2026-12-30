@@ -24,3 +24,11 @@ All operations are performed locally. Only use apps you own or have permission t
 [Download APK 3.1 (debug)](https://github.com/itzmahmudj/multiclone/releases/download/v3.1/MultiClone-3.1-debug.apk)
 
 [Лицензии / Licenses](licenses/) — Inter, JetBrains Mono (SIL OFL), Apache 2.0.
+
+## VirusTotal
+
+[Отчёт / Scan report: `MultiClone-3.1-debug.apk`](https://www.virustotal.com/gui/file/a205ab447bd60ef133da8deafa9b06f0f1de52107c09ee0bcb0d728c08c61666)
+
+**RU · 30 декабря 2026:** ни один из 62 антивирусов не пометил этот APK как вредоносный (0/62). Ещё 12 не дали результата: 4 не успели завершить проверку, 6 не поддерживали формат файла, у 2 произошла ошибка. Отсутствие срабатываний не гарантирует безопасность файла.
+
+**EN · 30 December 2026:** none of the 62 antivirus engines flagged this APK as malicious (0/62). Another 12 returned no result: 4 timed out, 6 did not support the file type, and 2 failed. Zero detections do not guarantee the file is safe.
